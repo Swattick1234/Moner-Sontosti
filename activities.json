@@ -1,0 +1,17 @@
+[
+  {
+    "image": "work.jpg",
+    "title": "Food Distribution",
+    "desc": "We distributed food to 200 families in rural villages."
+  },
+  {
+    "image": "work2.jpg",
+    "title": "Medical Camp",
+    "desc": "Free health check-up camp for children and elderly."
+  },
+  {
+    "image": "work3.jpg",
+    "title": "School Supplies Drive",
+    "desc": "Provided books & stationery to 150 underprivileged kids."
+  }
+]
